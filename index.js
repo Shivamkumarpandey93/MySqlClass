@@ -8,9 +8,9 @@ const methodOverride = require("method-override"); //Method-Override setup.
 const { v4: uuidv4 } = require("uuid");
 
 
-//MethodOverride setup.
 app.use(methodOverride("_method"));
 app.use(express.urlencoded({extended: true}));  //To parse form data in req.body
+
 //Ejs setup.
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "/views"));
