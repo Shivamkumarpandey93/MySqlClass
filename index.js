@@ -4,7 +4,7 @@ const mysql = require("mysql2");
 const express = require("express");
 const app = express();
 const path = require("path"); //Ejs path setup.
-const methodOverride = require("method-override"); //Method-Override setup.
+const methodOverride = require("method-override"); //Method-Override path setup.
 const { v4: uuidv4 } = require("uuid");
 
 
@@ -182,6 +182,7 @@ app.delete("/user/:id/", (req, res) => {
   }
 });
 
+// console.dir(app);// Show all directory of express app.
 app.listen(8000, ()=> {
   console.log("Server is running on port 8000");
 });
